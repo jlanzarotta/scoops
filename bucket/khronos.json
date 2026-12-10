@@ -1,12 +1,12 @@
 {
-    "version": "2026.17.00",
+    "version": "2026.18.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jlanzarotta/khronos/releases/download/2026.17.00/khronos_Windows_x86_64.zip",
+            "url": "https://github.com/jlanzarotta/khronos/releases/download/2026.18.0/khronos_Windows_x86_64.zip",
             "bin": [
                 "khronos.exe"
             ],
-            "hash": "e6a6dd959a5dc9a6a59ab13b7cab8e1e431b7c260eb9ea601adcf800cbff6486"
+            "hash": "d4adde5ca5ee71f8085f76196664306c154249823490a10b4d6da4f6eeb9736c"
         }
     },
     "homepage": "https://github.com/jlanzarotta/khronos",
